@@ -7,6 +7,7 @@ public partial class NewScript : Node
 	public override void _Ready()
 	{
         GD.Print("Player script reached GD and is running.");
+		GD.Print("fuck you gegea");
     }
 
 	// Called every frame. 'delta' is the elapsed time since the previous frame.
